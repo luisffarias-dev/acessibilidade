@@ -1,0 +1,23 @@
+body{
+    background-color: white;
+    color: black;   
+    font-family: arial,sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+.alto-contraste
+{
+    background-color: black;
+    color: white;
+}
+.alto-contraste a{
+    color: yellow;
+}
+.buttons-icons{
+    height: 20px;
+    width: 20px;
+}
+.preto-e-branco{
+    filter: grayscale(100%);
+}

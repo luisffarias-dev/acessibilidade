@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acessibilidade</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <div class="buttons">
+        <button id="libras"><img src="/assets/icons/libras.png" class="buttons-icons" title="Ferramenta Libras"></button>
+        <button id="aumentar-texto" onclick="aumentar()"><img src="/assets/icons/a_mais.png" class="buttons-icons" title="Ferramenta Aumentar Texto"></button>
+        <button id="diminuir-texto" onclick="diminuir()"><img src="/assets/icons/a_menos.png" class="buttons-icons" title="Ferramenta Diminuir Texto"></button>
+        <button id="alternar-contraste" onclick="contraste()"><img src="/assets/icons/contraste.png" class="buttons-icons" title="Ferramenta Alto Contraste"></button>
+        <button id="preto-branco" onclick="pretoeBranco()"><img src="/assets/icons/preto_e_branco.png" class="buttons-icons" title="Ferramenta Preto e Branco"></button>
+        <button id="comando-voz" onclick="escutar()"><img src="/assets/icons/voz.png" class="buttons-icons" title="Ferramenta Comando de Voz"></button>
+        <button id="resetar-padrao" onclick="resetar()"><img src="/assets/icons/reset.png" class="buttons-icons" title="Ferramenta Resetar Padrão"></button>
+    </div>
+    <div class="txt">
+    <h1>Testando Ferramentas ACD</h1>
+    <h2>Testando link <a href="">clique aqui</h2> </a>
+    </div>
+    <div class="images">
+        <img src="/assets/icons/simbolos.webp" alt="Registro de simbolos de acessibilidade" title="Acessibilidade">
+        <figcaption>Icones de acessibilidade </figcaption>
+        </img>
+    </div>
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+        <div class="vw-plugin-top-wrapper">
+        </div>
+    </div>
+    </div>
+</body>
+<script src="index.js"></script>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script>
+</html>
